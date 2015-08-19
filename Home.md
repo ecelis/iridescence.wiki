@@ -2,23 +2,23 @@
 
 ## User Manual
 
+- Dependencies
 - Build from source
-- Install
+- Run
 - Quick Start
+
+
+### Dependencies
+
+Smart Connector runs on Java, tested with OpenJDK 1.7, requires
+Leiningen 2.0+ in order to build the project from source. For running
+one of the resulting binaries only the JRE is required.
+
+- [Leiningen](http://leiningen.org/)
 
 
 ### Build from source
 
-In order to build Smart Connector you need to install Leiningen first.
-(Java 8 SDK is a requirement for both lein and Smart Connector, so it is
-assumed to be already installed)
-
-    mkdir ~/bin ; cd ~/bin
-    wget https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein
-    chmod 755 lein
-    ./lein
-    export PATH=~/bin:$PATH
-    cd ~
     git clone --recursive https://github.com/ecelis/iridescence.git
     cd iridescence
     ./build.sh
@@ -64,5 +64,6 @@ change default settings.
 
 ### Quick Start
 
-1. Browse http://127.0.0.1:3000
-
+1. Browse http://127.0.0.1:3000 ![Smart Connector](img/sc001.png)
+2. Click on the Adapter
+3. Select adapter (the red shape)
